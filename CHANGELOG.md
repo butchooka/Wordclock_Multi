@@ -1,5 +1,8 @@
 # Changelog – Wordclock_Multi
 
+## 2026-11-30 - MakerWorld model online
+- README / README_DE: MakerWorld link added (https://makerworld.com/de/models/3687691).
+
 ## 2026-11-26 - SCAD side-by-side view in print orientation
 - `Wordclock_Model.scad`: `PART = "All_SideBySide"` now places every part in its print orientation on z = 0 (front
   face down, rear flat, holders standing, supports included); one export, then "Split to objects" in Bambu Studio.

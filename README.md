@@ -12,7 +12,7 @@ Deutsche Fassung: [README_DE.md](README_DE.md)
 </p>
 
 3D model (case, front per language, stand, wall and Skadis holders, picture frame version):
-**MakerWorld:** _link follows_ <!-- MAKERWORLD_LINK -->
+**MakerWorld:** [Word Clock 16x16 in 30+ languages with Customizer](https://makerworld.com/en/models/3687691-word-clock-16x16-in-30-languages-with-customzier) <!-- MAKERWORLD_LINK -->
 The models are not part of this repository.
 
 Model, print and firmware are tested for all languages. Grammar and spelling confirmed: DE (Deutsch),

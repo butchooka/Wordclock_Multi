@@ -12,7 +12,7 @@ English version: [README.md](README.md)
 </p>
 
 3D-Modell (Gehäuse, Front je Sprache, Ständer, Wand- und Skadis-Halter, Bilderrahmen-Version):
-**MakerWorld:** _Link folgt_ <!-- MAKERWORLD_LINK -->
+**MakerWorld:** [Wortuhr 16x16 in 30+ Sprachen mit Customizer](https://makerworld.com/de/models/3687691-word-clock-16x16-in-30-languages-with-customzier) <!-- MAKERWORLD_LINK -->
 Die Modelle sind nicht Teil dieses Repositorys.
 
 Modell, Druck und Firmware sind für alle Sprachen getestet. Grammatik und Schreibweise bestätigt:
