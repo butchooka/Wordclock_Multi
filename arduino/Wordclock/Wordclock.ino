@@ -214,7 +214,7 @@ void setDefaults() {
   S.tOnl = true; S.mir = true; S.srp = true;   // zigzag wiring as default
   S.uiEn = false;
   S.tiMin = 20; S.tiMax = 25; S.toMin = 5; S.toMax = 30;
-  S.fxd = 30; S.blk = 1.5f; S.apiTo = 30;
+  S.fxd = 30; S.blk = 2.0f; S.apiTo = 30;
   S.txt = WC_LANG.ap_ssid;
 }
 

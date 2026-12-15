@@ -114,13 +114,20 @@ static inline void wc_fx_stars(WcRgb *f, const WcFxCtx &c) {
   }
 }
 
-// ---------------- Blink: slow breathing of the whole matrix in the effect colour ----------------
+// ---------------- Blink: "red alert" pulse of the whole matrix in the effect colour ----------------
+// Cycle: hold bright 25 %, fade out 30 %, dark (faint glow) 15 %, fade in 30 %; gamma 2.2 for a visible fade
 static inline void wc_fx_blink(WcRgb *f, const WcFxCtx &c) {
   const float cyc = c.cycle > 0.1f ? c.cycle : 0.1f;
-  float v = 0.5f - 0.5f * cosf(6.2831853f * c.ts / cyc);
-  v = 0.04f + 0.96f * v;
-  const WcRgb p = wc_scale(c.color, v);
-  for (int i = 0; i < WC_N; i++) f[i] = p;
+  const float p = fmodf(c.ts, cyc) / cyc;  // 0..1
+  const float ON = 0.25f, OUT = 0.30f, OFF = 0.15f, IN = 1.0f - ON - OUT - OFF;
+  float v;
+  if (p < ON) v = 1.0f;
+  else if (p < ON + OUT) v = 0.5f + 0.5f * cosf(3.14159265f * (p - ON) / OUT);
+  else if (p < ON + OUT + OFF) v = 0.0f;
+  else v = 0.5f - 0.5f * cosf(3.14159265f * (p - ON - OUT - OFF) / IN);
+  v = 0.02f + 0.98f * powf(v, 2.2f);  // faint glow in the dark phase
+  const WcRgb px = wc_scale(c.color, v);
+  for (int i = 0; i < WC_N; i++) f[i] = px;
 }
 
 // ---------------- Register ----------------

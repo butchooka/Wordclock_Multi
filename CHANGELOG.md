@@ -1,5 +1,10 @@
 # Changelog – Wordclock_Multi
 
+## 2026-12-14 - Blink effect: "red alert" pulse
+- `src/wc_effects.h` (Arduino + ESPHome): `blink` now holds bright, fades out, stays dark with a faint glow (2 %) and
+  fades in again (25/30/15/30 % of the cycle), gamma 2.2 so the fade is clearly visible. Works for every effect colour.
+- Default blink cycle 2.0 s (was 1.5 s) in `core.yaml` and `Wordclock.ino`; saved values on existing devices stay.
+
 ## 2026-11-30 - MakerWorld model online
 - README / README_DE: MakerWorld link added (https://makerworld.com/de/models/3687691).
 
